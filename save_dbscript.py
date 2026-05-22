@@ -6,6 +6,7 @@ def save_dbscript():
     df = pd.read_csv("amazon.csv")
 
     # conexão sql server
+    # conexao deve ser relativa a nome do banco de dados/localhost
     engine = create_engine(
     "mssql+pyodbc://DESKTOP-SUG6FA1\\SQLEXPRESS01/AmazonAnalytics?driver=ODBC+Driver+17+for+SQL+Server&trusted_connection=yes"
 )
